@@ -242,6 +242,8 @@ export const CATALOG = [
    v:"Cuatro capítulos y se ve en una noche, pero 40% de crítica y 14% de público. La agrego porque me la pediste, no porque la recomiende."},
   {id:"harold-kumar-guantanamo", t:"Harold & Kumar Escape from Guantanamo Bay", y:2008, ty:"peli", g:"Comedia", pf:"Prime Video", tier:"C", wiki:"Harold & Kumar Escape from Guantanamo Bay",
    v:"Comedia de porro de manual, con la escena del unicornio de Neil Patrick Harris como su gran momento. Vale por esa secuencia más que por la película."},
+  {id:"legend-of-tarzan", t:"La leyenda de Tarzán", y:2016, ty:"peli", g:"Aventura", pf:"Max", tier:"C", wiki:"The Legend of Tarzan (film)",
+   v:"Skarsgård, Robbie, Waltz, Samuel L. Jackson y Hounsou, dirigidos por el de las últimas cuatro de Harry Potter. En el papel no falla nada; en pantalla sí. 35% en RT sobre 257 críticas y la queja repetida es que arrastra."},
   {id:"end-of-oak-street", t:"The End of Oak Street", y:2026, ty:"peli", g:"Sci-fi", pf:"Alquiler", tier:"A", wiki:"The End of Oak Street",
    v:"Un barrio entero arrancado de la realidad y tirado en un mundo hostil. David Robert Mitchell dirigiendo, J.J. Abrams produciendo, Hathaway y McGregor. 86% en RT sobre 351 críticas y 100 minutos."},
   {id:"the-dog-stars", t:"The Dog Stars", y:2026, ty:"peli", g:"Sci-fi", pf:"Cine", tier:"B", wiki:"The Dog Stars",
