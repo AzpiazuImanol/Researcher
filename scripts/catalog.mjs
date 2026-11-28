@@ -242,6 +242,8 @@ export const CATALOG = [
    v:"Cuatro capítulos y se ve en una noche, pero 40% de crítica y 14% de público. La agrego porque me la pediste, no porque la recomiende."},
   {id:"harold-kumar-guantanamo", t:"Harold & Kumar Escape from Guantanamo Bay", y:2008, ty:"peli", g:"Comedia", pf:"Prime Video", tier:"C", wiki:"Harold & Kumar Escape from Guantanamo Bay",
    v:"Comedia de porro de manual, con la escena del unicornio de Neil Patrick Harris como su gran momento. Vale por esa secuencia más que por la película."},
+  {id:"end-of-oak-street", t:"The End of Oak Street", y:2026, ty:"peli", g:"Sci-fi", pf:"Alquiler", tier:"A", wiki:"The End of Oak Street",
+   v:"Un barrio entero arrancado de la realidad y tirado en un mundo hostil. David Robert Mitchell dirigiendo, J.J. Abrams produciendo, Hathaway y McGregor. 86% en RT sobre 351 críticas y 100 minutos."},
   {id:"the-dog-stars", t:"The Dog Stars", y:2026, ty:"peli", g:"Sci-fi", pf:"Cine", tier:"B", wiki:"The Dog Stars",
    v:"Ridley Scott post-apocalíptico con Jacob Elordi. Lo mejor de él desde The Martian, pero deliberadamente apagada: mucho clima y pocos personajes a los que agarrarse."},
   {id:"the-boys", t:"The Boys", y:2019, ty:"serie", g:"Acción", pf:"Prime Video", now:true, wiki:"The Boys (TV series)",
