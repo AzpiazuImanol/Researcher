@@ -45,7 +45,7 @@ export const CATALOG = [
    v:"Iñárritu y Lubezki. Brutal, helada y lenta, pero la fotografía sola la justifica."},
   {id:"gangs-of-new-york", t:"Gangs of New York", y:2002, ty:"peli", g:"Crimen", pf:"Netflix", tier:"A", wiki:"Gangs of New York",
    v:"Scorsese. Day-Lewis está monumental y sostiene una película desprolija."},
-  {id:"blood-diamond", t:"Diamantes de sangre", y:2006, ty:"peli", g:"Thriller", pf:"Netflix", tier:"A", wiki:"Blood Diamond",
+  {id:"blood-diamond", t:"Diamantes de sangre", y:2006, ty:"peli", g:"Thriller", pf:"Prime Video", tier:"A", wiki:"Blood Diamond",
    v:"DiCaprio y Hounsou. Tensa, con un conflicto real de fondo bien contado."},
   {id:"indiana-jones", t:"Indiana Jones", y:1981, ty:"peli", g:"Acción", pf:"Disney+", tier:"A", wiki:"Raiders of the Lost Ark",
    v:"En busca del arca perdida y La última cruzada son las que valen. Las otras dos son opcionales."},
